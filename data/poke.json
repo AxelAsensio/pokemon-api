@@ -1,0 +1,85 @@
+{
+  "pokemon": [
+    {
+      "id": 1,
+      "name": "Bulbasaur",
+      "type": [
+        "Planta",
+        "Veneno"
+      ],
+      "hp": 45
+    },
+    {
+      "id": 4,
+      "name": "Charmander",
+      "type": [
+        "Fuego"
+      ],
+      "hp": 39
+    },
+    {
+      "id": 7,
+      "name": "Squirtle",
+      "type": [
+        "Agua"
+      ],
+      "hp": 44
+    },
+    {
+      "id": 25,
+      "name": "Pikachu",
+      "type": [
+        "Eléctrico"
+      ],
+      "hp": 35
+    },
+    {
+      "id": 26,
+      "name": "Eevee",
+      "type": [
+        "Normal"
+      ],
+      "hp": 55
+    },
+    {
+      "id": 27,
+      "name": "Test",
+      "type": [
+        "Normal"
+      ],
+      "hp": 50
+    },
+    {
+      "id": 28,
+      "name": "Eevee",
+      "type": [
+        "Normal"
+      ],
+      "hp": 55
+    },
+    {
+      "id": 29,
+      "name": "Eevee",
+      "type": [
+        "Normal"
+      ],
+      "hp": 55
+    },
+    {
+      "id": 30,
+      "name": "Eevee",
+      "type": [
+        "Normal"
+      ],
+      "hp": 55
+    },
+    {
+      "id": 31,
+      "name": "Eevee",
+      "type": [
+        "Normal"
+      ],
+      "hp": 55
+    }
+  ]
+}
